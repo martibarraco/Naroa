@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo — naroa.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo"><span class="brand-wordmark">naroa.</span></a>
+    <nav class="nav-main" aria-label="Principal">
+      <a href="catalogo.html" aria-current="page">Catálogo</a>
+      <a href="about.html">About Us</a>
+      <a href="index.html#cliente">Cliente</a>
+    </nav>
+    <div class="header-utils">
+      <div class="search-wrap">
+        <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8" /><path d="m21 21-4.35-4.35" />
+        </svg>
+        <input type="search" placeholder="Buscar" class="search-input" />
+      </div>
+      <button type="button" class="icon-btn" aria-label="Favoritos">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      </button>
+      <a href="#" class="cart-btn" aria-label="Carrito">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main class="catalog-main">
+    <div class="catalog-layout">
+      <aside class="catalog-sidebar" aria-label="Secciones del catálogo">
+        <nav aria-label="Categorías">
+          <ul class="catalog-section-list">
+            <li><a href="#vestidos">Vestidos</a></li>
+            <li><a href="#tops">Tops</a></li>
+            <li><a href="#sandalias">Sandalias</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <div class="catalog-content">
+        <header class="catalog-page-head">
+          <h1 class="catalog-page-title">Catálogo</h1>
+        </header>
+
+        <section id="vestidos" class="catalog-section" aria-labelledby="titulo-vestidos">
+          <h2 id="titulo-vestidos" class="catalog-section-heading">Vestidos</h2>
+          <div id="vestidos-grid" class="catalog-grid"></div>
+        </section>
+
+        <section id="tops" class="catalog-section" aria-labelledby="titulo-tops">
+          <h2 id="titulo-tops" class="catalog-section-heading">Tops</h2>
+          <div id="tops-grid" class="catalog-grid"></div>
+        </section>
+
+        <section id="sandalias" class="catalog-section" aria-labelledby="titulo-sandalias">
+          <h2 id="titulo-sandalias" class="catalog-section-heading">Sandalias</h2>
+          <div id="sandalias-grid" class="catalog-grid"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span class="brand-wordmark brand-wordmark--inline">naroa.</span> — 2026.</p>
+  </footer>
+  <script src="js/catalog-data.js"></script>
+  <script src="js/catalog-app.js"></script>
+</body>
+</html>
