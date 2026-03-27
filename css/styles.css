@@ -671,7 +671,7 @@ a {
   }
 
   .header-utils {
-    justify-content: stretch;
+    justify-content: flex-end;
     padding: 0;
     flex-wrap: wrap;
   }
@@ -686,12 +686,18 @@ a {
   }
 
   .icon-btn {
-    flex: 1;
+    flex: 0 0 56px;
+    width: 56px;
+    height: 56px;
     border-right: 1px solid var(--gray-border);
+    min-height: 56px;
   }
 
   .cart-btn {
     flex: 0 0 56px;
+    width: 56px;
+    height: 56px;
+    min-height: 56px;
   }
 
   .hero-inner {
@@ -714,12 +720,12 @@ a {
 
 @media (max-width: 600px) {
   .collections-grid {
-    grid-template-columns: 1fr;
-    min-height: auto;
+    grid-template-columns: 1fr 1fr;
+    min-height: 360px;
   }
 
   .collection-panel .collection-bg {
-    min-height: 280px;
+    min-height: 360px;
   }
 
   .collections-title {
